@@ -1,0 +1,9 @@
+project: savantenvs/python-zstandard
+target: compression-dict
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_compression_dict
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compression-dict/testsuite

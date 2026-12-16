@@ -1,0 +1,9 @@
+project: savantenvs/python-zstandard
+target: compression-params
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_compression_params
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compression-params/testsuite

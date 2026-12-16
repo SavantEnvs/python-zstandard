@@ -1,0 +1,9 @@
+project: savantenvs/python-zstandard
+target: decompressor-decompress
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_decompressor_decompress
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decompressor-decompress/testsuite

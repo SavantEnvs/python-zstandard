@@ -1,0 +1,2 @@
+# build.sh outputs (fuzz binaries, objects, the test interpreter)
+out/
